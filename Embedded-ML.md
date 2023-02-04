@@ -9,6 +9,7 @@ Embedded Machine Learning.
 - ...
 
 ## Papers
+- https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
 ## Projects
