@@ -13,6 +13,10 @@ Embedded Machine Learning Resources
 - https://tinyml.mit.edu/
 - ...
 
+## Hardware
+- https://openmv.io/
+- ...
+
 ## Papers
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
 - https://github.com/gigwegbe/tinyml-papers-and-projects
@@ -20,6 +24,7 @@ Embedded Machine Learning Resources
 
 ## Projects
 - https://opencv.org/
+- https://www.donkeycar.com/
 - http://www.gierad.com/projects/supersensor/
 - ...
 
