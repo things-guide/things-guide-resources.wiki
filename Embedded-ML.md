@@ -51,7 +51,7 @@ Projects large or small, frameworks, communities, etc.
 - ...
 
 ## Use Cases
-- http://www.tamberg.org/orgcon/2019/YourTurnDomesticAI.pdf
+- http://www.tamberg.org/orgcon/2019/YourTurnDomesticAI.pdf (Speculative)
 - ...
 
 ## Various
