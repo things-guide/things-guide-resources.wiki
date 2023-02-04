@@ -26,6 +26,10 @@ Internet of Things (IoT) Resources
 - https://github.com/tamberg/fhnw-iot/wiki#hardware
 - ...
 
+## Platforms
+- https://thingspeak.com/
+- ...
+
 ## Papers & Articles
 - http://www.tamberg.org/fhnw/2019/IoTHardwareForCSBachelorStudents.pdf
 - ...
@@ -38,6 +42,8 @@ Internet of Things (IoT) Resources
 - https://github.com/betteriot/betteriot-principles
 - https://github.com/tamberg/fhnw-iot-bricks
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
+- https://github.com/influxdata/influxdb
+- https://github.com/grafana/grafana
 - ...
 
 ## Tutorials
