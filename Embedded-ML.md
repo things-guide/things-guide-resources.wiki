@@ -14,6 +14,7 @@ Embedded Machine Learning Resources
 - ...
 
 ## Papers
+- https://www.gierad.com/assets/supersensor/supersensor.pdf
 - https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
