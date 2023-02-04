@@ -30,5 +30,10 @@ Internet of Things (IoT) Resources
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
 - ...
 
+# Tutorials
+- https://github.com/tamberg/circuitpython-workshop
+- https://github.com/tamberg/luftdaten-workshop
+- ...
+
 ## Various
 - ...
