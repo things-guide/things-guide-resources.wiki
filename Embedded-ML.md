@@ -15,6 +15,7 @@ Articles, blog posts, whitepapers, etc.
 
 ## Courses
 - https://www.coursera.org/learn/introduction-to-embedded-machine-learning
+- https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning
 - https://tinyml.mit.edu/
 - ...
 
