@@ -44,7 +44,7 @@ Platforms and hosted services
 - ...
 
 ## Projects
-Projects, large or small, communities, etc.
+Projects, large or small, frameworks, communities, etc.
 - https://github.com/betteriot/betteriot-principles
 - https://github.com/tamberg/fhnw-iot-bricks
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
