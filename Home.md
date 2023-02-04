@@ -1,4 +1,4 @@
-# Things Guide Resources Wiki
+# Things.Guide Resources Wiki
 
 Found a typo or something missing? [Submit an issue](./../issues).
 
