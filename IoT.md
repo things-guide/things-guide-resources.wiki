@@ -19,6 +19,7 @@ Internet of Things (IoT) Resources
 * https://www.amazon.com/Making-Embedded-Systems-Patterns-Software/dp/1449302149
 
 ## Courses
+- https://github.com/tamberg/fhnw-iot
 - ...
 
 ## Papers
