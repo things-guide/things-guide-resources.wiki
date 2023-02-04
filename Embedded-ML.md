@@ -1,5 +1,8 @@
 Embedded Machine Learning Resources
 
+## Articles
+- https://petewarden.com/2019/04/14/what-machine-learning-needs-from-hardware/
+
 ## Books
 ### Embedded ML
 - https://www.oreilly.com/library/view/ai-at-the/9781098120191/
@@ -10,6 +13,7 @@ Embedded Machine Learning Resources
 - ...
 
 ## Courses
+- https://www.coursera.org/learn/introduction-to-embedded-machine-learning
 - https://tinyml.mit.edu/
 - ...
 
