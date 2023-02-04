@@ -30,7 +30,7 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Platforms
-Platforms and hosted services
+Platforms and hosted services for data storage, device management, etc.
 - https://thingspeak.com/
 - http://dweet.io/
 - https://ifttt.com/ (via [Maker Webhooks](https://ifttt.com/maker_webhooks))
