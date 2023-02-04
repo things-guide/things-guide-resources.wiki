@@ -2,6 +2,7 @@ Embedded Machine Learning Resources
 
 ## Articles
 Articles, blog posts, whitepapers, etc.
+- https://petewarden.com/2015/05/23/why-are-eight-bits-enough-for-deep-neural-networks/
 - https://petewarden.com/2019/04/14/what-machine-learning-needs-from-hardware/
 - ...
 
