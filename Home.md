@@ -6,8 +6,10 @@ Found a typo or something missing? [Submit an issue](./../issues).
 - [IoT Books](./IoT#books)
 - [IoT Courses](./IoT#courses)
 - [IoT Papers](./IoT#papers)
+- [IoT Projects](./IoT#projects)
 
 ## Embedded ML
 - [Embedded ML Books](./Embedded-ML#books)
 - [Embedded ML Courses](./Embedded-ML#courses)
 - [Embedded ML Papers](./Embedded-ML#papers)
+- [Embedded ML Projects](./Embedded-ML#projects)
