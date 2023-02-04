@@ -18,7 +18,8 @@ Embedded Machine Learning Resources
 - https://coral.withgoogle.com/
 - https://espressif.com/ (e.g. [ESP-EYE](https://www.espressif.com/en/products/devkits/esp-eye/overview))
 - https://nvidia.com/ (e.g. [Jetson Nano](https://www.nvidia.com/de-de/autonomous-machines/embedded-systems/jetson-nano/))
-- https://openmv.io/
+- https://openmv.io/ (e.g. [OpenMV Cam H7 R2](https://openmv.io/collections/products/products/openmv-cam-h7-r2))
+- https://sipeed.com/ e.g. ([M1s Dock](https://wiki.sipeed.com/hardware/en/maix/m1s/m1s_dock.html))
 - ...
 
 ## Papers
