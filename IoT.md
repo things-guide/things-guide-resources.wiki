@@ -7,21 +7,17 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Books
-### Tech
 * https://www.amazon.com/Building-Web-Things-Dominique-Guinard/dp/1617292680
 * https://www.amazon.com/Enchanted-Objects-Innovation-Design-Technology/dp/1476725640
 * https://www.amazon.com/Technical-Foundations-IoT-Boris-Adryan/dp/163081251X
-### Design
 * https://www.amazon.com/Designing-Connected-Products-Consumer-Internet/dp/1449372562
 * https://www.amazon.com/Smart-Things-Ubiquitous-Computing-Experience/dp/0123748992
 * https://www.amazon.com/Smarter-Homes-Technology-Change-Thinking/dp/148423362X
-### Future
 * https://www.amazon.com/Epic-Struggle-Internet-Things-ebook/dp/B00N7EKIJ4
 * https://www.amazon.com/Future-Ethics-Cennydd-Bowles/dp/1999601912
 * https://www.amazon.com/Seeing-like-State-Certain-Condition/dp/0300078153
-### Makers
 * https://www.amazon.com/Designing-Internet-Things-Adrian-McEwen/dp/111843062X
-* https://www.amazon.com/Making-Things-Talk-Sensors-Networks/dp/1680452150 ([German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
+* https://www.amazon.com/Making-Things-Talk-Sensors-Networks/dp/1680452150 (also in [German](https://www.amazon.de/Making-Things-Talk-hören-fühlen/dp/386899162X))
 * https://www.amazon.com/Making-Embedded-Systems-Patterns-Software/dp/1449302149
 
 ## Courses
