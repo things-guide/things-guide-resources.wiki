@@ -14,6 +14,10 @@ Embedded Machine Learning Resources
 - ...
 
 ## Hardware
+- https://arduino.cc/ (e.g. [Nicla](https://store.arduino.cc/collections/arduino-nicla))
+- https://coral.withgoogle.com/
+- https://espressif.com/ (e.g. [ESP-EYE](https://www.espressif.com/en/products/devkits/esp-eye/overview))
+- https://nvidia.com/ (e.g. [Jetson Nano](https://www.nvidia.com/de-de/autonomous-machines/embedded-systems/jetson-nano/))
 - https://openmv.io/
 - ...
 
