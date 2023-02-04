@@ -26,13 +26,13 @@ Embedded Machine Learning Resources
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
 - ...
 
+## Presentations
+- ...
+
 ## Projects
 - https://opencv.org/
 - https://www.donkeycar.com/
 - http://www.gierad.com/projects/supersensor/
-- ...
-
-## Slides
 - ...
 
 ## Tutorials
