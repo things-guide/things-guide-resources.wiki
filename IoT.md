@@ -27,6 +27,7 @@ Internet of Things (IoT) Resources
 - ...
 
 ## Platforms
+Platforms and hosted services
 - https://thingspeak.com/
 - ...
 
@@ -39,6 +40,7 @@ Internet of Things (IoT) Resources
 - ...
 
 ## Projects
+Projects, large or small, communities, etc.
 - https://github.com/betteriot/betteriot-principles
 - https://github.com/tamberg/fhnw-iot-bricks
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
