@@ -1,7 +1,7 @@
 Internet of Things (IoT) Resources
 
 ## Articles
-Articles, blog posts, whitepapers etc.
+Articles, blog posts, whitepapers, etc.
 - http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 - http://www.tamberg.org/fhnw/2019/IoTHardwareForCSBachelorStudents.pdf
 - ...
