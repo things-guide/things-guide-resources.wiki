@@ -33,6 +33,10 @@ Articles, blog posts, whitepapers, etc.
 - https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
+## Platforms
+- https://www.edgeimpulse.com/
+- ...
+
 ## Presentations
 Presentation slides, video etc.
 - https://twitter.com/math_rachel/status/1342917167440805889 (Ethics Playlist)
