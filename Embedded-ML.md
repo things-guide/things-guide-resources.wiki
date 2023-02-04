@@ -35,7 +35,7 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Platforms
-Platforms and hosted services
+Platforms and hosted services for training, MLOps, etc.
 - https://www.edgeimpulse.com/
 - https://maixhub.com/
 - ...
