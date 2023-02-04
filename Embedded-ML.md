@@ -40,7 +40,8 @@ Embedded Machine Learning Resources
 - ...
 
 ## Various
-- https://www.tinyml.org/
+- https://petewarden.com/ (Blog)
+- https://tinyml.org/
 - https://usefulsensors.com/
 - https://github.com/gigwegbe/tinyml-papers-and-projects
 - https://en.wikipedia.org/wiki/Turing_test
