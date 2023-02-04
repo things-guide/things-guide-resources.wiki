@@ -33,6 +33,7 @@ Embedded Machine Learning Resources
 - https://opencv.org/
 - https://www.donkeycar.com/
 - http://www.gierad.com/projects/supersensor/
+- https://www.tensorflow.org/lite/
 - ...
 
 ## Tutorials
