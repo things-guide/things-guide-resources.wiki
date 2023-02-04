@@ -37,6 +37,7 @@ Articles, blog posts, whitepapers, etc.
 
 ## Presentations
 Presentation slides, video etc.
+- https://twitter.com/math_rachel/status/1342917167440805889 (Ethics Playlist)
 - ...
 
 ## Projects
