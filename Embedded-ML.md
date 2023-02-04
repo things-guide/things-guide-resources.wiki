@@ -13,8 +13,14 @@ Embedded Machine Learning Resources
 - https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
-## Presentations
+## Projects
 - ...
 
-## Projects
+## Slides
+- ...
+
+## Tutorials
+- ...
+
+## Various
 - ...
