@@ -36,6 +36,7 @@ Articles, blog posts, whitepapers etc.
 Platforms and hosted services
 - https://thingspeak.com/
 - http://dweet.io/
+- https://ifttt.com/ (via [Maker Webhooks](https://ifttt.com/maker_webhooks))
 - ...
 
 ## Papers
