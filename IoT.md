@@ -35,7 +35,7 @@ Internet of Things (IoT) Resources
 
 ## Tutorials
 - https://github.com/tamberg/circuitpython-workshop
-- https://github.com/tamberg/luftdaten-workshop
+- https://github.com/tamberg/luftdaten-workshop (German)
 - ...
 
 ## Various
