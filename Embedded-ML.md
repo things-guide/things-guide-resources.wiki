@@ -54,6 +54,7 @@ Projects large or small, frameworks, communities, etc.
 - ...
 
 ## Use Cases
+- https://ai.googleblog.com/2020/07/on-device-supermarket-product.html
 - http://www.tamberg.org/orgcon/2019/YourTurnDomesticAI.pdf (Speculative)
 - ...
 
