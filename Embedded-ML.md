@@ -1,7 +1,7 @@
 Embedded Machine Learning Resources
 
 ## Articles
-Including blog posts
+Articles, blog posts, whitepapers, etc.
 - https://petewarden.com/2019/04/14/what-machine-learning-needs-from-hardware/
 - ...
 
@@ -35,9 +35,11 @@ Including blog posts
 - ...
 
 ## Presentations
+Slides, video etc.
 - ...
 
 ## Projects
+Projects large or small, frameworks, communities, etc.
 - https://opencv.org/
 - https://www.donkeycar.com/
 - http://www.gierad.com/projects/supersensor/
@@ -46,6 +48,9 @@ Including blog posts
 - ...
 
 ## Tutorials
+- ...
+
+## Use Cases
 - ...
 
 ## Various
