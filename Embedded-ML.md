@@ -18,6 +18,7 @@ Embedded Machine Learning Resources
 - ...
 
 ## Projects
+- http://www.gierad.com/projects/supersensor/
 - ...
 
 ## Slides
