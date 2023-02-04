@@ -22,10 +22,16 @@ Internet of Things (IoT) Resources
 - https://github.com/tamberg/fhnw-iot
 - ...
 
-## Papers
+## Hardware
+- https://github.com/tamberg/fhnw-iot/wiki#hardware
+- ...
+
+## Papers & Articles
+- http://www.tamberg.org/fhnw/2019/IoTHardwareForCSBachelorStudents.pdf
 - ...
 
 ## Presentations
+- http://www.tamberg.org/cccamp/2019/TeachingIoT.pdf ([video](https://youtu.be/5F39sWoICqo?t=3749))
 - ...
 
 ## Projects
