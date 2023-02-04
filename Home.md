@@ -3,11 +3,11 @@
 Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Internet of Things (IoT)
-- [IoT Books](./IoT-Books)
-- [IoT Courses](./IoT-Courses)
-- [IoT Papers](./IoT-Papers)
+- [IoT Books](./IoT#books)
+- [IoT Courses](./IoT#courses)
+- [IoT Papers](./IoT#papers)
 
 ## Embedded ML
-- [Embedded ML Books](./Embedded-ML-Books)
-- [Embedded ML Courses](./Embedded-ML-Courses)
-- [Embedded ML Papers](./Embedded-ML-Papers)
+- [Embedded ML Books](./Embedded-ML#books)
+- [Embedded ML Courses](./Embedded-ML#courses)
+- [Embedded ML Papers](./Embedded-ML#papers)
