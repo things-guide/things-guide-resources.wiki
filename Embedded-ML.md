@@ -1,7 +1,9 @@
 Embedded Machine Learning Resources
 
 ## Articles
+Including blog posts
 - https://petewarden.com/2019/04/14/what-machine-learning-needs-from-hardware/
+- ...
 
 ## Books
 ### Embedded ML
@@ -29,6 +31,7 @@ Embedded Machine Learning Resources
 
 ## Papers
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
+- https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
 ## Presentations
@@ -48,7 +51,6 @@ Embedded Machine Learning Resources
 ## Various
 - https://petewarden.com/ (Blog)
 - https://usefulsensors.com/
-- https://github.com/gigwegbe/tinyml-papers-and-projects
 - https://en.wikipedia.org/wiki/Turing_test
 - https://en.wikipedia.org/wiki/Chinese_room
 - ...
