@@ -41,6 +41,7 @@ Platforms and hosted services
 - ...
 
 ## Presentations
+Presentation slides, video, etc.
 - http://www.tamberg.org/cccamp/2019/TeachingIoT.pdf ([video](https://youtu.be/5F39sWoICqo?t=3749))
 - ...
 
