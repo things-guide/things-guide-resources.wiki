@@ -25,6 +25,9 @@ Internet of Things (IoT) Resources
 ## Papers
 - ...
 
+## Presentations
+- ...
+
 ## Projects
 - https://github.com/tamberg/fhnw-iot-bricks
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
