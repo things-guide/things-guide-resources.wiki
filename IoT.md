@@ -24,3 +24,6 @@ Internet of Things (IoT) Resources
 
 ## Papers
 - ...
+
+## Projects
+- ...
