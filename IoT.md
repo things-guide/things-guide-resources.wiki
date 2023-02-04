@@ -29,6 +29,7 @@ Internet of Things (IoT) Resources
 ## Platforms
 Platforms and hosted services
 - https://thingspeak.com/
+- http://dweet.io/
 - ...
 
 ## Papers & Articles
@@ -46,6 +47,7 @@ Projects, large or small, communities, etc.
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
 - https://github.com/influxdata/influxdb
 - https://github.com/grafana/grafana
+- https://nodered.org/
 - ...
 
 ## Tutorials
