@@ -19,7 +19,6 @@ Embedded Machine Learning Resources
 
 ## Papers
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
-- https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
 ## Projects
@@ -36,6 +35,7 @@ Embedded Machine Learning Resources
 
 ## Various
 - https://www.tinyml.org/
+- https://github.com/gigwegbe/tinyml-papers-and-projects
 - https://en.wikipedia.org/wiki/Turing_test
 - https://en.wikipedia.org/wiki/Chinese_room
 - ...
