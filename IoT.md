@@ -20,6 +20,7 @@ Internet of Things (IoT) Resources
 
 ## Courses
 - https://github.com/tamberg/fhnw-iot
+- https://github.com/mitwelten/mitwelten-iot-hardware-poc
 - ...
 
 ## Papers
