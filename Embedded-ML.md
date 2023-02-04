@@ -35,6 +35,7 @@ Embedded Machine Learning Resources
 - https://www.donkeycar.com/
 - http://www.gierad.com/projects/supersensor/
 - https://www.tensorflow.org/lite/
+- https://tinyml.org/
 - ...
 
 ## Tutorials
@@ -42,7 +43,6 @@ Embedded Machine Learning Resources
 
 ## Various
 - https://petewarden.com/ (Blog)
-- https://tinyml.org/
 - https://usefulsensors.com/
 - https://github.com/gigwegbe/tinyml-papers-and-projects
 - https://en.wikipedia.org/wiki/Turing_test
