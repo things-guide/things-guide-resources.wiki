@@ -29,3 +29,6 @@ Internet of Things (IoT) Resources
 - https://github.com/tamberg/fhnw-iot-bricks
 - https://github.com/mitwelten/mitwelten-iot-hardware-poc
 - ...
+
+## Various
+- ...
