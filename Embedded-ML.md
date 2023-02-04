@@ -40,7 +40,7 @@ Platforms and hosted services
 
 ## Presentations
 Presentation slides, video etc.
-- https://twitter.com/math_rachel/status/1342917167440805889 (Ethics Playlist)
+- https://twitter.com/math_rachel/status/1342917167440805889 (ML ethics playlist)
 - ...
 
 ## Projects
