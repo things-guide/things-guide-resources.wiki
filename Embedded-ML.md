@@ -8,11 +8,8 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Books
-### Embedded ML
 - https://www.oreilly.com/library/view/ai-at-the/9781098120191/
 - https://www.oreilly.com/library/view/tinyml/9781492052036/
-
-### ML
 - https://www.manning.com/books/deep-learning-with-python
 - ...
 
