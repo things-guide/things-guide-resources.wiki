@@ -18,6 +18,7 @@ Embedded Machine Learning Resources
 - ...
 
 ## Projects
+- https://opencv.org/
 - http://www.gierad.com/projects/supersensor/
 - ...
 
@@ -28,6 +29,7 @@ Embedded Machine Learning Resources
 - ...
 
 ## Various
+- https://www.tinyml.org/
 - https://en.wikipedia.org/wiki/Turing_test
 - https://en.wikipedia.org/wiki/Chinese_room
 - ...
