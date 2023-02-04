@@ -17,6 +17,7 @@ Articles, blog posts, whitepapers, etc.
 - https://www.coursera.org/learn/introduction-to-embedded-machine-learning
 - https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (with [Github repo](https://github.com/tinyMLx/courseware/tree/master/edX))
 - https://tinyml.mit.edu/
+- https://developers.google.com/machine-learning/crash-course
 - ...
 
 ## Hardware
@@ -57,6 +58,7 @@ Projects large or small, frameworks, communities, etc.
 - ...
 
 ## Tutorials
+- https://experiments.withgoogle.com/collection/tfliteformicrocontrollers
 - ...
 
 ## Use Cases
