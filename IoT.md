@@ -20,7 +20,6 @@ Internet of Things (IoT) Resources
 
 ## Courses
 - https://github.com/tamberg/fhnw-iot
-- https://github.com/mitwelten/mitwelten-iot-hardware-poc
 - ...
 
 ## Papers
@@ -28,4 +27,5 @@ Internet of Things (IoT) Resources
 
 ## Projects
 - https://github.com/tamberg/fhnw-iot-bricks
+- https://github.com/mitwelten/mitwelten-iot-hardware-poc
 - ...
