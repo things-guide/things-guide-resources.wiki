@@ -3,6 +3,7 @@
 Found a typo or something missing? [Submit an issue](./../issues).
 
 ## Internet of Things (IoT)
+- [IoT Articles](./IoT#articles)
 - [IoT Books](./IoT#books)
 - [IoT Courses](./IoT#courses)
 - [IoT Hardware](./IoT#hardware)
@@ -12,6 +13,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 - [IoT Tutorials](./IoT#tutorials)
 
 ## Embedded ML
+- [Embedded ML Articles](./Embedded-ML#articles)
 - [Embedded ML Books](./Embedded-ML#books)
 - [Embedded ML Courses](./Embedded-ML#courses)
 - [Embedded ML Hardware](./Embedded-ML#hardware)
