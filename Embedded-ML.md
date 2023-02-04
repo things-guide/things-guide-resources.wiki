@@ -46,6 +46,7 @@ Projects large or small, frameworks, communities, etc.
 - http://www.gierad.com/projects/supersensor/
 - https://www.tensorflow.org/lite/
 - https://tinyml.org/
+- https://mlperf.org/
 - ...
 
 ## Tutorials
