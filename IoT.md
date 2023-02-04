@@ -1,5 +1,9 @@
 Internet of Things (IoT) Resources
 
+## Articles
+Articles, blog posts, etc.
+- http://www.tamberg.org/fhnw/2019/IoTHardwareForCSBachelorStudents.pdf
+
 ## Books
 ### Tech
 * https://www.amazon.com/Building-Web-Things-Dominique-Guinard/dp/1617292680
@@ -32,8 +36,7 @@ Platforms and hosted services
 - http://dweet.io/
 - ...
 
-## Papers & Articles
-- http://www.tamberg.org/fhnw/2019/IoTHardwareForCSBachelorStudents.pdf
+## Papers
 - ...
 
 ## Presentations
