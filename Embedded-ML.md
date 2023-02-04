@@ -35,7 +35,7 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Presentations
-Slides, video etc.
+Presentation slides, video etc.
 - ...
 
 ## Projects
