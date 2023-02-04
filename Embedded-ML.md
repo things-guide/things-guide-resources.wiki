@@ -37,6 +37,7 @@ Articles, blog posts, whitepapers, etc.
 ## Platforms
 Platforms and hosted services
 - https://www.edgeimpulse.com/
+- https://maixhub.com/
 - ...
 
 ## Presentations
