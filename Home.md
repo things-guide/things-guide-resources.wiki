@@ -16,4 +16,6 @@ Found a typo or something missing? [Submit an issue](./../issues).
 - [Embedded ML Courses](./Embedded-ML#courses)
 - [Embedded ML Hardware](./Embedded-ML#hardware)
 - [Embedded ML Papers](./Embedded-ML#papers)
+- [Embedded ML Presentations](./Embedded-ML#presentations)
 - [Embedded ML Projects](./Embedded-ML#projects)
+- [Embedded ML Tutorials](./Embedded-ML#tutorials)
