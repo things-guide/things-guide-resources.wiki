@@ -27,7 +27,7 @@ Articles, blog posts, whitepapers, etc.
 - https://nvidia.com/ (e.g. [Nvidia Jetson Nano](https://www.nvidia.com/de-de/autonomous-machines/embedded-systems/jetson-nano/))
 - https://openmv.io/ (e.g. [OpenMV Cam H7 R2](https://openmv.io/collections/products/products/openmv-cam-h7-r2))
 - https://www.raspberrypi.com/ (e.g. [Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) with [Pi Cam v3](https://www.raspberrypi.com/products/camera-module-3/))
-- https://sipeed.com/ e.g. ([Sipeed M1s Dock](https://wiki.sipeed.com/hardware/en/maix/m1s/m1s_dock.html))
+- https://sipeed.com/ (e.g. [Sipeed M1s Dock](https://wiki.sipeed.com/hardware/en/maix/m1s/m1s_dock.html))
 - ...
 
 ## Papers
