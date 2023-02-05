@@ -13,6 +13,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 - [IoT Projects](./IoT#projects)
 - [IoT Tutorials](./IoT#tutorials)
 - [IoT Use Cases](./IoT#use-cases)
+- [IoT Various](./IoT#various)
 
 ## Embedded ML
 - [Embedded ML Articles](./Embedded-ML#articles)
@@ -25,3 +26,4 @@ Found a typo or something missing? [Submit an issue](./../issues).
 - [Embedded ML Projects](./Embedded-ML#projects)
 - [Embedded ML Tutorials](./Embedded-ML#tutorials)
 - [Embedded ML Use Cases](./Embedded-ML#use-cases)
+- [Embedded ML Various](./Embedded-ML#various)
