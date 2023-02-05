@@ -51,8 +51,9 @@ Presentation slides, video etc.
 Projects large or small, frameworks, communities, etc.
 - https://opencv.org/
 - https://www.donkeycar.com/
-- https://github.com/emlearn/emlearn
 - http://www.gierad.com/projects/supersensor/
+- https://github.com/emlearn/emlearn
+- https://github.com/Fraunhofer-IMS/AIfES_for_Arduino
 - https://www.tensorflow.org/lite/
 - https://tinyml.org/
 - https://mlperf.org/
