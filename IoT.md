@@ -58,6 +58,7 @@ Projects, large or small, frameworks, communities, etc.
 ## Tutorials
 - https://github.com/tamberg/circuitpython-workshop
 - https://github.com/tamberg/luftdaten-workshop (German)
+- https://github.com/tamberg/pi-lora#pi-lora
 - ...
 
 ## Use Cases
