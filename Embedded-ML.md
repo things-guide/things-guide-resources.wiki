@@ -11,6 +11,8 @@ Articles, blog posts, whitepapers, etc.
 - https://www.oreilly.com/library/view/ai-at-the/9781098120191/
 - https://www.oreilly.com/library/view/tinyml/9781492052036/
 - https://www.manning.com/books/deep-learning-with-python
+- https://www.thetinymlbook.com
+- https://www.packtpub.com/product/tinyml-cookbook/9781801814973
 - ...
 
 ## Courses
