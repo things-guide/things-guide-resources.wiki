@@ -22,6 +22,7 @@ Articles, blog posts, whitepapers, etc.
 - https://tinyml.mit.edu/
 - https://www.udemy.com/course/intro-to-embedded-ml/
 - https://developers.google.com/machine-learning/crash-course
+- https://tinyml.seas.harvard.edu/teach/
 - ...
 
 ## Hardware
