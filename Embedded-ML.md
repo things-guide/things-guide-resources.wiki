@@ -59,6 +59,7 @@ Projects large or small, frameworks, communities, etc.
 - https://www.tensorflow.org/lite/
 - https://tinyml.org/
 - https://mlperf.org/
+- https://github.com/berthubert/hello-dl
 - ...
 
 ## Tutorials
