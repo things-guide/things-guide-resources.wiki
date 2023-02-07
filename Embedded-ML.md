@@ -23,6 +23,7 @@ Articles, blog posts, whitepapers, etc.
 - https://www.udemy.com/course/intro-to-embedded-ml/
 - https://developers.google.com/machine-learning/crash-course
 - https://tinyml.seas.harvard.edu/teach/
+- https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
 - ...
 
 ## Hardware
@@ -75,6 +76,7 @@ Projects large or small, frameworks, communities, etc.
 ## Use Cases
 - https://ai.googleblog.com/2020/07/on-device-supermarket-product.html
 - http://www.tamberg.org/orgcon/2019/YourTurnDomesticAI.pdf (Speculative)
+- https://conservationxlabs.com/sentinel
 - ...
 
 ## Various
