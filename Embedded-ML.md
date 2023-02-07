@@ -13,6 +13,7 @@ Articles, blog posts, whitepapers, etc.
 - https://www.manning.com/books/deep-learning-with-python
 - https://www.thetinymlbook.com
 - https://www.packtpub.com/product/tinyml-cookbook/9781801814973
+- https://www.routledge.com/Machine-Learning-on-Commodity-Tiny-Devices-Theory-and-Practice/Guo-Zhou/p/book/9781032374239
 - ...
 
 ## Courses
