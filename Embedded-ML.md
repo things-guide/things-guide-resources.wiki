@@ -33,6 +33,7 @@ Articles, blog posts, whitepapers, etc.
 - https://openmv.io/ (e.g. [OpenMV Cam H7 R2](https://openmv.io/collections/products/products/openmv-cam-h7-r2))
 - https://www.raspberrypi.com/ (e.g. [Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) with [Pi Cam v3](https://www.raspberrypi.com/products/camera-module-3/))
 - https://sipeed.com/ (e.g. [Sipeed M1s Dock](https://wiki.sipeed.com/hardware/en/maix/m1s/m1s_dock.html))
+- https://hailo.ai/products/
 - ...
 
 ## Papers
@@ -44,6 +45,7 @@ Articles, blog posts, whitepapers, etc.
 Platforms and hosted services for training, MLOps, etc.
 - https://www.edgeimpulse.com/
 - https://maixhub.com/
+- https://colab.research.google.com/#scrollTo=OwuxHmxllTwN
 - ...
 
 ## Presentations
