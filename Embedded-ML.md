@@ -40,6 +40,7 @@ Articles, blog posts, whitepapers, etc.
 ## Papers
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
 - https://github.com/gigwegbe/tinyml-papers-and-projects
+- [Edge Impulse: An MLOps Platform for Tiny Machine Learning] https://arxiv.org/pdf/2212.03332.pdf
 - ...
 
 ## Platforms
