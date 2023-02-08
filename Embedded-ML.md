@@ -73,6 +73,7 @@ Projects large or small, frameworks, communities, etc.
 ## Tutorials
 - https://experiments.withgoogle.com/collection/tfliteformicrocontrollers
 - https://www.arm.com/resources/dummies-guide/embedded-machine-learning
+- [Nvidia Developer's Guide](https://docs.nvidia.com/jetson/archives/r34.1/DeveloperGuide/index.html) 
 - ...
 
 ## Use Cases
