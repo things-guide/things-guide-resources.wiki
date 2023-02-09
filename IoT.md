@@ -34,6 +34,7 @@ Platforms and hosted services for data storage, device management, etc.
 - http://dweet.io/
 - https://ifttt.com/ (via [Maker Webhooks](https://ifttt.com/maker_webhooks))
 - https://test.mosquitto.org/
+- https://thethingsnetwork.org/
 - https://thingspeak.com/
 - ...
 
