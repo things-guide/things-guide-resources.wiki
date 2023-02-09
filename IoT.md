@@ -32,9 +32,9 @@ Articles, blog posts, whitepapers, etc.
 ## Platforms
 Platforms and hosted services for data storage, device management, etc.
 - http://dweet.io/
-- https://ifttt.com/ (via [Maker Webhooks](https://ifttt.com/maker_webhooks))
+- https://ifttt.com/ (via [maker webhooks](https://ifttt.com/maker_webhooks))
 - https://test.mosquitto.org/
-- https://thethingsnetwork.org/
+- https://thethingsnetwork.org/ (via [console](https://console.cloud.thethings.network/))
 - https://thingspeak.com/
 - ...
 
