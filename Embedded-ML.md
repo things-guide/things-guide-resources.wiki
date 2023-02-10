@@ -23,7 +23,6 @@ Articles, blog posts, whitepapers, etc.
     - https://www.edx.org/course/applications-of-tinyml (see [Syllabus](https://www.edx.org/course/applications-of-tinyml#syllabus))
     - https://www.edx.org/course/deploying-tinyml (see [Syllabus](https://www.edx.org/course/deploying-tinyml#syllabus))
 - https://pll.harvard.edu/course/fundamentals-tinyml
-- https://tinyml.mit.edu/
 - https://www.udemy.com/course/intro-to-embedded-ml/
 - https://developers.google.com/machine-learning/crash-course
 - https://tinyml.seas.harvard.edu/teach/
@@ -40,6 +39,8 @@ Articles, blog posts, whitepapers, etc.
 - https://sipeed.com/ (e.g. [Sipeed M1s Dock](https://wiki.sipeed.com/hardware/en/maix/m1s/m1s_dock.html))
 - https://hailo.ai/products/
 - ...
+
+## Labs
 
 ## Papers
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
@@ -86,8 +87,11 @@ Projects large or small, frameworks, communities, etc.
 - ...
 
 ## Various
+- https://tinyml.mit.edu/
+- https://hanlab.mit.edu/
 - https://petewarden.com/ (Blog)
 - https://usefulsensors.com/
 - https://en.wikipedia.org/wiki/Turing_test
 - https://en.wikipedia.org/wiki/Chinese_room
+- https://www.ims.fraunhofer.de/en/Business-Unit/Industry/Industrial-AI/Artificial-Intelligence-for-Embedded-Systems-AIfES.html
 - ...
