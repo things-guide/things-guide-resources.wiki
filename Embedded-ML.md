@@ -23,7 +23,7 @@ Articles, blog posts, whitepapers, etc.
     - https://www.edx.org/course/applications-of-tinyml (see [Syllabus](https://www.edx.org/course/applications-of-tinyml#syllabus))
     - https://www.edx.org/course/deploying-tinyml (see [Syllabus](https://www.edx.org/course/deploying-tinyml#syllabus))
 - https://pll.harvard.edu/course/fundamentals-tinyml
-- https://www.udemy.com/course/intro-to-embedded-ml/ (see [Course Curriculum](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
+- https://www.udemy.com/course/intro-to-embedded-ml/ (see [Syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
 - https://developers.google.com/machine-learning/crash-course
 - https://tinyml.seas.harvard.edu/teach/
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
