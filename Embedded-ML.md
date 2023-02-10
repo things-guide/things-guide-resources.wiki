@@ -17,8 +17,11 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Courses
-- https://www.coursera.org/learn/introduction-to-embedded-machine-learning (see [ToC](https://www.coursera.org/learn/introduction-to-embedded-machine-learning#syllabus))
+- https://www.coursera.org/learn/introduction-to-embedded-machine-learning (see [Syllabus](https://www.coursera.org/learn/introduction-to-embedded-machine-learning#syllabus))
 - https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (see [Code](https://github.com/tinyMLx/courseware/tree/master/edX))
+    - https://www.edx.org/course/fundamentals-of-tinyml (see [Syllabus](https://www.edx.org/course/fundamentals-of-tinyml#syllabus))
+    - https://www.edx.org/course/applications-of-tinyml (see [Syllabus](https://www.edx.org/course/applications-of-tinyml#syllabus))
+    - https://www.edx.org/course/deploying-tinyml (see [Syllabus](https://www.edx.org/course/deploying-tinyml#syllabus))
 - https://pll.harvard.edu/course/fundamentals-tinyml
 - https://tinyml.mit.edu/
 - https://www.udemy.com/course/intro-to-embedded-ml/
