@@ -43,12 +43,12 @@ Articles, blog posts, whitepapers, etc.
 - https://hailo.ai/products/
 - ...
 
-## Labs
-
 ## Papers
 - [Synthetic Sensors: Towards General-Purpose Sensing](https://www.gierad.com/assets/supersensor/supersensor.pdf)
-- https://github.com/gigwegbe/tinyml-papers-and-projects
 - [Edge Impulse: An MLOps Platform for Tiny Machine Learning](https://arxiv.org/pdf/2212.03332.pdf)
+- https://tinyml.mit.edu/projects/
+- https://hanlab.mit.edu/publications/
+- https://github.com/gigwegbe/tinyml-papers-and-projects
 - ...
 
 ## Platforms
