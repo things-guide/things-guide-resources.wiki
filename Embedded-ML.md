@@ -30,6 +30,7 @@ Articles, blog posts, whitepapers, etc.
     - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/pandas_dataframe_ultraquick_tutorial.ipynb (Required)
 - https://tinyml.seas.harvard.edu/teach/
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
+- https://tinyml.seas.harvard.edu/courses/ (3rd party)
 - ...
 
 ## Hardware
