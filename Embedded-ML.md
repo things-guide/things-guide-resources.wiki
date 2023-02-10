@@ -25,9 +25,9 @@ Articles, blog posts, whitepapers, etc.
 - https://pll.harvard.edu/course/fundamentals-tinyml
 - https://www.udemy.com/course/intro-to-embedded-ml/ (see [Syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
 - https://developers.google.com/machine-learning/crash-course
-    - https://developers.google.com/machine-learning/problem-framing (Prerequisite)
-    - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/numpy_ultraquick_tutorial.ipynb (Prerequisite)
-    - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/pandas_dataframe_ultraquick_tutorial.ipynb (Prerequisite)
+    - https://developers.google.com/machine-learning/problem-framing (Required)
+    - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/numpy_ultraquick_tutorial.ipynb (Required)
+    - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/pandas_dataframe_ultraquick_tutorial.ipynb (Required)
 - https://tinyml.seas.harvard.edu/teach/
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
 - ...
