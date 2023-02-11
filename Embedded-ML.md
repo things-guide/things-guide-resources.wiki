@@ -19,7 +19,7 @@ Articles, blog posts, whitepapers, etc.
 ## Courses
 - https://www.coursera.org/learn/introduction-to-embedded-machine-learning (with [syllabus](https://www.coursera.org/learn/introduction-to-embedded-machine-learning#syllabus))
 - https://www.coursera.org/learn/computer-vision-with-embedded-machine-learning (with [syllabus](https://www.coursera.org/learn/computer-vision-with-embedded-machine-learning#syllabus))
-- https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (with [code](https://github.com/tinyMLx/courseware/tree/master/edX))
+- https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (with [code](https://github.com/tinyMLx/courseware/tree/master/edX), [syllabus](https://github.com/tinyMLx/courseware/tree/master/edX))
 - https://www.edx.org/course/fundamentals-of-tinyml (with [syllabus](https://www.edx.org/course/fundamentals-of-tinyml#syllabus))
 - https://www.edx.org/course/applications-of-tinyml (with [syllabus](https://www.edx.org/course/applications-of-tinyml#syllabus))
 - https://www.edx.org/course/deploying-tinyml (with [syllabus](https://www.edx.org/course/deploying-tinyml#syllabus))
