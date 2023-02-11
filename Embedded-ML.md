@@ -27,8 +27,10 @@ Articles, blog posts, whitepapers, etc.
 - https://pll.harvard.edu/course/fundamentals-tinyml
 - https://www.udemy.com/course/intro-to-embedded-ml/ (with [Syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
 - https://tinyml.seas.harvard.edu/teach/
-- https://tinyml.seas.harvard.edu/courses/ (3rd party)
+- https://tinyml.seas.harvard.edu/courses/ (3rd party courses)
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
+- https://tinyml.seas.harvard.edu/teach/ (Resources)
+- https://tinymlx.org/ (Resources, with [Code](https://github.com/tinyMLx))
 - ...
 
 ## Hardware
@@ -72,7 +74,6 @@ Projects large or small, frameworks, communities, etc.
 - https://github.com/Fraunhofer-IMS/AIfES_for_Arduino
 - https://www.tensorflow.org/lite/
 - https://tinyml.org/
-- https://tinymlx.org/ (with [Code](https://github.com/tinyMLx))
 - https://mlperf.org/
 - https://berthub.eu/tmp/hello-dl/ (with [code](https://github.com/berthubert/hello-dl))
 - ...
