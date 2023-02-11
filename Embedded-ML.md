@@ -72,6 +72,7 @@ Projects large or small, frameworks, communities, etc.
 - https://github.com/Fraunhofer-IMS/AIfES_for_Arduino
 - https://www.tensorflow.org/lite/
 - https://tinyml.org/
+- https://tinymlx.org/ (with [Code](https://github.com/tinyMLx))
 - https://mlperf.org/
 - https://berthub.eu/tmp/hello-dl/ (with [code](https://github.com/berthubert/hello-dl))
 - ...
@@ -94,7 +95,6 @@ Projects large or small, frameworks, communities, etc.
 
 ## Various
 - https://tinyml.mit.edu/
-- https://tinymlx.org/ (with [Code](https://github.com/tinyMLx))
 - https://hanlab.mit.edu/
 - https://petewarden.com/ (Blog)
 - https://usefulsensors.com/
