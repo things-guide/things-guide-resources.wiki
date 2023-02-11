@@ -28,7 +28,7 @@ Articles, blog posts, whitepapers, etc.
 - https://www.udemy.com/course/intro-to-embedded-ml/ (with [syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2 (with [syllabus](https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2#material-slides-noteboooks-code-and-docs-in-english-videos-in-portuguese))
 - https://efficientml.ai/ (with [syllabus](https://efficientml.ai/schedule/))
-- https://tinyml.seas.upenn.edu/
+- https://tinyml.seas.upenn.edu/ (with [syllabus](https://docs.google.com/document/d/1JFby6rC18-HvJ68IxXYFiRJP9viuZWtvutVjcwHCPRc/edit))
 - https://tinyml.seas.harvard.edu/courses/ (3rd party courses)
 - https://tinyml.seas.harvard.edu/teach/ (resources)
 - https://tinymlx.org/ (resources)
