@@ -29,7 +29,7 @@ Articles, blog posts, whitepapers, etc.
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2 (with [syllabus](https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2#material-slides-noteboooks-code-and-docs-in-english-videos-in-portuguese))
 - https://tinyml.seas.harvard.edu/courses/ (3rd party courses)
 - https://tinyml.seas.harvard.edu/teach/ (resources)
-- https://tinymlx.org/ (resources, with [code](https://github.com/tinyMLx))
+- https://tinymlx.org/ (resources)
 - ...
 
 ## Hardware
