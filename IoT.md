@@ -23,7 +23,8 @@ Articles, blog posts, whitepapers, etc.
 
 ## Courses
 - https://github.com/tamberg/fhnw-iot
-- ...
+- https://lnu-ftk.instructure.com/courses/233
+
 
 ## Hardware
 - https://github.com/tamberg/fhnw-iot/wiki#hardware
@@ -60,6 +61,7 @@ Projects, large or small, frameworks, communities, etc.
 - https://github.com/tamberg/circuitpython-workshop
 - https://github.com/tamberg/luftdaten-workshop (German)
 - https://github.com/tamberg/pi-lora#pi-lora
+- https://github.com/iot-lnu/applied-iot
 - ...
 
 ## Use Cases
