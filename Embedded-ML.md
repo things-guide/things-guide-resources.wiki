@@ -94,6 +94,7 @@ Projects large or small, frameworks, communities, etc.
 
 ## Various
 - https://tinyml.mit.edu/
+- https://tinymlx.org/ (with [Code](https://github.com/tinyMLx))
 - https://hanlab.mit.edu/
 - https://petewarden.com/ (Blog)
 - https://usefulsensors.com/
