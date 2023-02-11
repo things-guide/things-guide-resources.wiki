@@ -73,6 +73,8 @@ Projects large or small, frameworks, communities, etc.
 - http://www.gierad.com/projects/supersensor/
 - https://github.com/emlearn/emlearn
 - https://github.com/Fraunhofer-IMS/AIfES_for_Arduino
+- https://mcunet.mit.edu/
+- https://ofa.mit.edu/
 - https://www.tensorflow.org/lite/
 - https://tinyml.org/
 - https://mlperf.org/
