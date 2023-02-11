@@ -26,10 +26,6 @@ Articles, blog posts, whitepapers, etc.
 - https://www.edx.org/course/mlops-for-scaling-tinyml
 - https://pll.harvard.edu/course/fundamentals-tinyml
 - https://www.udemy.com/course/intro-to-embedded-ml/ (see [Syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
-- https://developers.google.com/machine-learning/crash-course
-    - https://developers.google.com/machine-learning/problem-framing (Required)
-    - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/numpy_ultraquick_tutorial.ipynb (Required)
-    - https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/pandas_dataframe_ultraquick_tutorial.ipynb (Required)
 - https://tinyml.seas.harvard.edu/teach/
 - https://tinyml.seas.harvard.edu/courses/ (3rd party)
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
@@ -81,6 +77,10 @@ Projects large or small, frameworks, communities, etc.
 - ...
 
 ## Tutorials
+- https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/numpy_ultraquick_tutorial.ipynb
+- https://colab.research.google.com/github/google/eng-edu/blob/main/ml/cc/exercises/pandas_dataframe_ultraquick_tutorial.ipynb
+- https://developers.google.com/machine-learning/problem-framing
+- https://developers.google.com/machine-learning/crash-course
 - https://experiments.withgoogle.com/collection/tfliteformicrocontrollers
 - https://www.arm.com/resources/dummies-guide/embedded-machine-learning
 - [Nvidia Developer's Guide](https://docs.nvidia.com/jetson/archives/r34.1/DeveloperGuide/index.html) 
