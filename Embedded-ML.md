@@ -26,9 +26,8 @@ Articles, blog posts, whitepapers, etc.
 - https://www.edx.org/course/mlops-for-scaling-tinyml
 - https://pll.harvard.edu/course/fundamentals-tinyml
 - https://www.udemy.com/course/intro-to-embedded-ml/ (with [Syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
-- https://tinyml.seas.harvard.edu/teach/
-- https://tinyml.seas.harvard.edu/courses/ (3rd party courses)
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
+- https://tinyml.seas.harvard.edu/courses/ (3rd party courses)
 - https://tinyml.seas.harvard.edu/teach/ (Resources)
 - https://tinymlx.org/ (Resources, with [Code](https://github.com/tinyMLx))
 - ...
