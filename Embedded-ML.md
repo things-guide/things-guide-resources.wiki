@@ -51,7 +51,7 @@ Articles, blog posts, whitepapers, etc.
 - https://tinyml.mit.edu/projects/
 - https://hanlab.mit.edu/publications/
 - https://github.com/gigwegbe/tinyml-papers-and-projects
-- https://knowingmachines.org/reading-list
+- [Critical Dataset Studies Reading List](https://knowingmachines.org/reading-list)
 - ...
 
 ## Platforms
