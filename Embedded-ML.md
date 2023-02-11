@@ -17,19 +17,19 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Courses
-- https://www.coursera.org/learn/introduction-to-embedded-machine-learning (see [Syllabus](https://www.coursera.org/learn/introduction-to-embedded-machine-learning#syllabus))
+- https://www.coursera.org/learn/introduction-to-embedded-machine-learning (with [syllabus](https://www.coursera.org/learn/introduction-to-embedded-machine-learning#syllabus))
 - https://www.coursera.org/learn/computer-vision-with-embedded-machine-learning
-- https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (with [Code](https://github.com/tinyMLx/courseware/tree/master/edX))
-    - https://www.edx.org/course/fundamentals-of-tinyml (with [Syllabus](https://www.edx.org/course/fundamentals-of-tinyml#syllabus))
-    - https://www.edx.org/course/applications-of-tinyml (with [Syllabus](https://www.edx.org/course/applications-of-tinyml#syllabus))
-    - https://www.edx.org/course/deploying-tinyml (with [Syllabus](https://www.edx.org/course/deploying-tinyml#syllabus))
+- https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (with [code](https://github.com/tinyMLx/courseware/tree/master/edX))
+    - https://www.edx.org/course/fundamentals-of-tinyml (with [syllabus](https://www.edx.org/course/fundamentals-of-tinyml#syllabus))
+    - https://www.edx.org/course/applications-of-tinyml (with [syllabus](https://www.edx.org/course/applications-of-tinyml#syllabus))
+    - https://www.edx.org/course/deploying-tinyml (with [syllabus](https://www.edx.org/course/deploying-tinyml#syllabus))
 - https://www.edx.org/course/mlops-for-scaling-tinyml
 - https://pll.harvard.edu/course/fundamentals-tinyml
-- https://www.udemy.com/course/intro-to-embedded-ml/ (with [Syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
+- https://www.udemy.com/course/intro-to-embedded-ml/ (with [syllabus](https://www.udemy.com/course/intro-to-embedded-ml/#course-curriculum))
 - https://github.com/Mjrovai/UNIFEI-IESTI01-TinyML-2021.2
 - https://tinyml.seas.harvard.edu/courses/ (3rd party courses)
-- https://tinyml.seas.harvard.edu/teach/ (Resources)
-- https://tinymlx.org/ (Resources, with [Code](https://github.com/tinyMLx))
+- https://tinyml.seas.harvard.edu/teach/ (resources)
+- https://tinymlx.org/ (resources, with [code](https://github.com/tinyMLx))
 - ...
 
 ## Hardware
