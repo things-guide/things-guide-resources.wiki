@@ -68,4 +68,6 @@ Projects, large or small, frameworks, communities, etc.
 - ...
 
 ## Various
+
+- [List of satellite IoT companies and projects](https://github.com/sebastianbuettrich/satelliteIoT/blob/main/satelliteIoT_companies.md)
 - [Unintended Consequences](https://twitter.com/internetofshit)
