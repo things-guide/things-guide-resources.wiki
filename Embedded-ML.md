@@ -79,6 +79,7 @@ Projects large or small, frameworks, communities, etc.
 - https://tinyml.org/
 - https://mlperf.org/
 - https://berthub.eu/tmp/hello-dl/ (with [code](https://github.com/berthubert/hello-dl))
+- [Another Neural Toy (ANT) project, neural network training and support libraries in C++, CPU only atm](https://github.com/nom-de-guerre/ANT)
 - ...
 
 ## Tutorials
