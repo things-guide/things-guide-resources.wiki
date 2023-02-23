@@ -17,7 +17,8 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Courses
-- https://sites.google.com/g.harvard.edu/tinyml/?pli=1&fbclid=IwAR1S3Ti0BYVH_PzibwmtghzXkkcMqEduIuBn88fZ8B5HIr0UbpgmAaM9D7I#h.60my1stf1yp (https://sites.google.com/g.harvard.edu/tinyml/?pli=1&fbclid=IwAR1S3Ti0BYVH_PzibwmtghzXkkcMqEduIuBn88fZ8B5HIr0UbpgmAaM9D7I#h.60my1stf1yp)
+- https://sites.google.com/g.harvard.edu/tinyml/?pli=1&fbclid=IwAR1S3Ti0BYVH_PzibwmtghzXkkcMqEduIuBn88fZ8B5HIr0UbpgmAaM9D7I#h.60my1stf1yp (CS249r: Tiny Machine Learning)
+- https://wiki.seeedstudio.com/Wio-Terminal-TinyML-Kit-Course/ (Wio Terminal TinyML course)
 - https://www.coursera.org/learn/introduction-to-embedded-machine-learning (with [syllabus](https://www.coursera.org/learn/introduction-to-embedded-machine-learning#syllabus))
 - https://www.coursera.org/learn/computer-vision-with-embedded-machine-learning (with [syllabus](https://www.coursera.org/learn/computer-vision-with-embedded-machine-learning#syllabus))
 - https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning (with [code](https://github.com/tinyMLx/courseware/tree/master/edX), [syllabus](https://github.com/tinyMLx/courseware/tree/master/edX))
