@@ -93,7 +93,10 @@ Projects large or small, frameworks, communities, etc.
 - https://www.arm.com/resources/dummies-guide/embedded-machine-learning
 - [Nvidia Developer's Guide](https://docs.nvidia.com/jetson/archives/r34.1/DeveloperGuide/index.html) 
 - https://knowingmachines.org/critical-field-guide
+- [Coral dev board - getting started - from Grenoble Univ](https://github.com/CampusIoT/tutorial/tree/master/coral-devboard)
+- [Coral micro - getting started - from Grenoble Univ](https://github.com/CampusIoT/tutorial/tree/master/coral-devboard-micro)
 - ...
+
 
 ## Use Cases
 - https://ai.googleblog.com/2020/07/on-device-supermarket-product.html
