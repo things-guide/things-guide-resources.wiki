@@ -28,6 +28,7 @@ Articles, blog posts, whitepapers, etc.
 
 ## Hardware
 - https://github.com/tamberg/fhnw-iot/wiki#hardware
+- https://lnu-ftk.instructure.com/courses/233/pages/bill-of-material
 - ...
 
 ## Platforms
