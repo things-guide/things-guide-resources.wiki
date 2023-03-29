@@ -33,6 +33,7 @@ Articles, blog posts, whitepapers, etc.
 - https://tinyml.seas.upenn.edu/ (with [syllabus](https://docs.google.com/document/d/1JFby6rC18-HvJ68IxXYFiRJP9viuZWtvutVjcwHCPRc/edit))
 - https://tinyml.seas.harvard.edu/teach/ (resources)
 - https://tinymlx.org/ (resources)
+- https://github.com/djdunc/casa0018
 - ...
 
 ## Hardware
