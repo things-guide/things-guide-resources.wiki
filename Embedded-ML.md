@@ -37,7 +37,7 @@ Articles, blog posts, whitepapers, etc.
 - ...
 
 ## Hardware
-- https://arduino.cc/ (e.g. [Arduino Nicla](https://store.arduino.cc/collections/arduino-nicla))
+- https://arduino.cc/ (e.g. [Arduino TinyML Kit](https://store.arduino.cc/products/arduino-tiny-machine-learning-kit) or [Arduino Nicla](https://store.arduino.cc/collections/arduino-nicla))
 - https://coral.withgoogle.com/ (e.g. [Coral Dev Board Micro](https://coral.ai/products/dev-board-micro/))
 - https://espressif.com/ (e.g. [ESP-EYE](https://www.espressif.com/en/products/devkits/esp-eye/overview) or [Xiao ESP32S3 Sense with OV2640 Cam](https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html))
 - https://hailo.ai/products/
