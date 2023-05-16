@@ -100,6 +100,7 @@ Projects large or small, frameworks, communities, etc.
 
 
 ## Use Cases
+- https://experiments.withgoogle.com/tiny-sorter
 - https://ai.googleblog.com/2020/07/on-device-supermarket-product.html
 - http://www.tamberg.org/orgcon/2019/YourTurnDomesticAI.pdf (Speculative)
 - https://conservationxlabs.com/sentinel
