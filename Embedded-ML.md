@@ -35,7 +35,7 @@ Articles, blog posts, whitepapers, etc.
 - https://tinyml.seas.harvard.edu/teach/ (resources)
 - https://tinymlx.org/ (resources)
 - https://github.com/djdunc/casa0018
-- [058140 - HARDWARE ARCHITECTURES FOR EMBEDDED AND EDGE AI](https://www11.ceda.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=789883&polij_device_category=DESKTOP&__pj0=0&__pj1=83bf294fc412d90b8477152340a9af2e)
+- [058140 - Hardware Architectures for Embedded and Edge AI](https://www11.ceda.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=789883&polij_device_category=DESKTOP&__pj0=0&__pj1=83bf294fc412d90b8477152340a9af2e)
 - ...
 
 ## Hardware
