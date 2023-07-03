@@ -46,6 +46,7 @@ Platforms and hosted services for data storage, device management, etc.
 ## Presentations
 Presentation slides, video, etc.
 - http://www.tamberg.org/cccamp/2019/TeachingIoT.pdf ([video](https://youtu.be/5F39sWoICqo?t=3749))
+- http://www.tamberg.org/ictp/2023/BestPracticeForOpenTrainingMaterials.pdf
 - ...
 
 ## Projects
