@@ -69,6 +69,7 @@ Platforms and hosted services for training, MLOps, etc.
 Presentation slides, video etc.
 - https://twitter.com/math_rachel/status/1342917167440805889 (ML ethics playlist)
 - https://www.youtube.com/watch?v=VwVg9jCtqaU (ML "zero to hero")
+- https://hpssjellis.github.io/tinyMLjs/ictp2023presentation.html
 - ...
 
 ## Projects
