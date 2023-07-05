@@ -24,6 +24,7 @@ Articles, blog posts, whitepapers, etc.
 ## Courses
 - https://github.com/tamberg/fhnw-iot
 - https://lnu-ftk.instructure.com/courses/233
+- https://mau.se/en/study-education/programme/taiot
 
 
 ## Hardware
