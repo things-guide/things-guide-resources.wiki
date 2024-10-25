@@ -36,6 +36,7 @@ Articles, blog posts, whitepapers, etc.
 - https://tinymlx.org/ (resources)
 - https://github.com/djdunc/casa0018
 - [058140 - Hardware Architectures for Embedded and Edge AI](https://www11.ceda.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=789883&polij_device_category=DESKTOP&__pj0=0&__pj1=83bf294fc412d90b8477152340a9af2e)
+- https://hanlab.mit.edu/courses/2024-fall-65940 (via [this presentation](https://www.dropbox.com/scl/fi/udgt7c6sw5wpvrbh7us2t/Lec10-MCUNet.pdf))
 - ...
 
 ## Hardware
